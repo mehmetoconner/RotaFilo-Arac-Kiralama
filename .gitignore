@@ -1,0 +1,4 @@
+*.class
+makbuz_*.txt
+.vscode/
+.idea/
